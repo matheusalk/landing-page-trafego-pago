@@ -1,0 +1,22 @@
+# Sistema
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Node (caso use no futuro)
+node_modules/
+npm-debug.log*
+
+# Vercel
+.vercel/
+
+# Ambiente
+.env
+.env.local
+.env.production
